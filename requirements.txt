@@ -1,0 +1,21 @@
+# Core ML & Data
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# FastAPI Backend (Modern API)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Streamlit Dashboard
+streamlit>=1.28.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Optional: Advanced visualizations
+matplotlib>=3.7.0
+plotly>=5.17.0
